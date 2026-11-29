@@ -30,7 +30,7 @@ Tecnologias utilizadas
 
 📊 Linguagens mais usadas
 
-<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SNOWFORSE&layout=compact&theme=radical&hide_border=true&bg_color=131722" /> </td>
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AP0LLO0&layout=compact&theme=radical&hide_border=true&bg_color=131722" /> </td>
 </tr>
 </table>
 
