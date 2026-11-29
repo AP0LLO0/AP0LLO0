@@ -41,10 +41,10 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.instagram.com/apolinario.gh/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="48" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <img src="https://skillicons.dev/icons?i=discord" width="48" alt="Discord: .apollo.01" title=".apollo.01" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: .apollo.01" title=".apollo.01" />
   <a href="mailto:henriqueapolinariogustavo@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
