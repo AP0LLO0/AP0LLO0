@@ -23,7 +23,7 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,php,c,python,html,css,mysql,postgres" />
   <br />
-  <img src="https://skillicons.dev/icons?i=github,vscode,ubuntu" />
+  <img src="https://skillicons.dev/icons?i=github,vscode" />
 </div>
 
 ### 📊 Most used languages
