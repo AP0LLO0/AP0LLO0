@@ -1,36 +1,10 @@
-<h1 align="center">Oi! Eu sou o Apollo</h1> <table align="center" width="100%">
-<tr>
-    <!-- Lado Esquerdo: Sobre Mim -->
-    <td width="55%" valign="top">
-
-Sobre mim
-
-•
-🎓 Cursando Tecnologia em Análise e Desenvolvimento de Sistemas (TADS) no IFPR - 2/6
-
-
-
-<img width="100%" src="https://github-stats-extended.vercel.app/api?username=AP0LLO0&show_icons=true&theme=radical&hide_border=true&bg_color=131722" /> </td> <!-- Lado Direito: Tecnologias + Linguagens --> <td width="45%" valign="top" align="center">
-
-Tecnologias utilizadas
-
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=github,vscode,ubuntu" />
-  <img width="48px" src="https://raw.githubusercontent.com/geany/geany/master/icons/48x48/geany.png" align="top" />
-</div>
-
-
-
-
-
-
-
-
-
-📊 Linguagens mais usadas
-
-<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AP0LLO0&layout=compact&theme=radical&hide_border=true&bg_color=131722" /> </td>
-</tr>
-</table>
-
+<h1 align="center">Hi! I'm Apollo 👋</h1> <table align="center" width="100%"> <tr> <!-- Left side: About me --> <td width="55%" valign="top">
+About me
+🎓 Studying Systems Analysis and Development (TADS) at IFPR - 2nd of 6 semesters
+💻 Passionate about programming and learning new technologies
+🌱 Currently improving my skills in back-end and databases
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=AP0LLO0&show_icons=true&theme=radical&hide_border=true&bg_color=131722" /> </td> <!-- Right side: Technologies + Languages --> <td width="45%" valign="top" align="center">
+🛠️ Technologies
+<div align="center"> <img src="https://skillicons.dev/icons?i=java,php,c,python,html,css,mysql,postgres" /> <br /> <img src="https://skillicons.dev/icons?i=github,vscode,ubuntu" /> <img width="48px" src="https://raw.githubusercontent.com/geany/geany/master/icons/48x48/geany.png" align="top" /> </div>
+📊 Most used languages
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AP0LLO0&layout=compact&theme=radical&hide_border=true&bg_color=131722" /> </td> </tr> </table> <h2 align="center">🌐 Social media</h2> <div align="center"> <a href="https://github.com/AP0LLO0" target="_blank"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="https://www.linkedin.com/in/YOUR-USER" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://www.instagram.com/YOUR-USER" target="_blank"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /> </a> <a href="https://discord.com/users/YOUR-ID" target="_blank"> <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> </a> <a href="mailto:YOUR-EMAIL@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </div>
