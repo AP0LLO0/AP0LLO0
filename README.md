@@ -43,7 +43,7 @@
   <a href="https://www.instagram.com/apolinario.gh/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://discord.com/channels/@me" target="_blank">
+  <a href="https://discord.com/users/796379925271543848" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: .apollo.01" title=".apollo.01" />
   </a>
   <a href="mailto:henriqueapolinariogustavo@gmail.com">
